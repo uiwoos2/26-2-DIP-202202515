@@ -301,12 +301,12 @@
         "plt.show()"
       ],
       "metadata": {
-        "id": "iWdKFXYQsSNZ",
-        "outputId": "fce5b993-7782-41d6-8ac1-fb9c7990688a",
         "colab": {
           "base_uri": "https://localhost:8080/",
           "height": 291
-        }
+        },
+        "id": "iWdKFXYQsSNZ",
+        "outputId": "fce5b993-7782-41d6-8ac1-fb9c7990688a"
       },
       "execution_count": 50,
       "outputs": [
