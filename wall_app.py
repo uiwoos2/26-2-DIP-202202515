@@ -69,7 +69,7 @@ def run_analysis(upload, settings, onset_override, label):
     scan = cached_scan(h, path, label)
     res = tremor.analyze_video(
         path, window_s=settings["window_s"], start_offset_s=settings["offset_s"],
-        distance_cm=settings["distance_cm"] or None, height_cm=settings["height_cm"], height_mode=settings["height_mode"],
+        distance_cm=settings["distance_cm"] or None, height_cm=settings["height_cm"], height_mode=(settings["height_mode"] if label == "이완" else "manual"),
         dot_mm=settings["dot_mm"], scale_mode=settings["scale_mode"],
         manual_ppm_x=settings["ppm_x"], manual_ppm_y=settings["ppm_y"],
         onset_override_s=onset_override, scan=scan)
